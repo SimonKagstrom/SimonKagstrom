@@ -7,6 +7,7 @@ If you're interested in having me as a consultant, feel free to contact me!
 ## Featured projects
 I do a lot of open source work in my spare time, which is available here. A few of the highlights are:
 
+- [radbuzz](https://github.com/SimonKagstrom/radbuzz): An ESP32-based speedometer / GPS for a VESC-based electrical moped, written in modern C++
 - [maelir](https://github.com/SimonKagstrom/maelir): An ESP32-based GPS plotter for classic boats, written in modern C++
 - [kcov](https://github.com/SimonKagstrom/kcov): A code coverage tool for Linux/FreeBSD/MacOS using breakpoints for coverage collection
 - [emilpro](https://github.com/SimonKagstrom/emilpro): A Qt-based graphical disassembler for multiple architectures
